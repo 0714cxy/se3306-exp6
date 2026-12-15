@@ -16,6 +16,7 @@ export default defineConfig({
     }),
   ],
   build: {
+    assetsDir: '',
     target: 'esnext',
     minify: false,
     cssCodeSplit: false,

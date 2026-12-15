@@ -149,13 +149,13 @@ export default function App() {
               <div className="manifest-card">
                 <strong>remoteCatalog</strong>
                 <p>暴露模块：<code>./CatalogPanel</code></p>
-                <p>入口文件：<code>./remotes/catalog/assets/remoteEntry.js</code></p>
+                <p>入口文件：<code>./remotes/catalog/remoteEntry.js</code></p>
                 <p>共享依赖：<code>react</code>, <code>react-dom</code>（单例复用）</p>
               </div>
               <div className="manifest-card">
                 <strong>remoteAnalytics</strong>
                 <p>暴露模块：<code>./AnalyticsPanel</code></p>
-                <p>入口文件：<code>./remotes/analytics/assets/remoteEntry.js</code></p>
+                <p>入口文件：<code>./remotes/analytics/remoteEntry.js</code></p>
                 <p>共享依赖：<code>react</code>, <code>react-dom</code>（单例复用）</p>
               </div>
             </div>

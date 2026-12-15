@@ -25,8 +25,8 @@ npx serve dist  # 打开后在 DevTools Network 可观察到 remoteEntry.js 运�
 ### 方式二：多端口独立进程运行（5000 / 5001 / 5002）
 ```bash
 npm run build:remotes
-npm run preview:catalog    # http://localhost:5001/assets/remoteEntry.js
-npm run preview:analytics  # http://localhost:5002/assets/remoteEntry.js
+npm run preview:catalog    # http://localhost:5001/remoteEntry.js
+npm run preview:analytics  # http://localhost:5002/remoteEntry.js
 # 设置环境变量 VITE_REMOTE_CATALOG_URL 与 VITE_REMOTE_ANALYTICS_URL 后打包并启动 host (:5000)
 ```
 

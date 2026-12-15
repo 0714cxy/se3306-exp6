@@ -40,5 +40,5 @@ copyRecursive(
 
 console.log('\nUnified Module Federation dist/ assembled successfully!');
 console.log(' - Host: dist/index.html');
-console.log(' - Remote A: dist/remotes/catalog/assets/remoteEntry.js');
-console.log(' - Remote B: dist/remotes/analytics/assets/remoteEntry.js');
+console.log(' - Remote A: dist/remotes/catalog/remoteEntry.js');
+console.log(' - Remote B: dist/remotes/analytics/remoteEntry.js');

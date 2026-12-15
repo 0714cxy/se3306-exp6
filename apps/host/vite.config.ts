@@ -15,14 +15,14 @@ export default defineConfig({
         remoteCatalog: {
           external: catalogOverride
             ? `Promise.resolve(${JSON.stringify(catalogOverride)})`
-            : `Promise.resolve(new URL('./remotes/catalog/assets/remoteEntry.js', window.location.href).href)`,
+            : `Promise.resolve(new URL('./remotes/catalog/remoteEntry.js', window.location.href).href)`,
           externalType: 'promise',
           from: 'vite',
         },
         remoteAnalytics: {
           external: analyticsOverride
             ? `Promise.resolve(${JSON.stringify(analyticsOverride)})`
-            : `Promise.resolve(new URL('./remotes/analytics/assets/remoteEntry.js', window.location.href).href)`,
+            : `Promise.resolve(new URL('./remotes/analytics/remoteEntry.js', window.location.href).href)`,
           externalType: 'promise',
           from: 'vite',
         },

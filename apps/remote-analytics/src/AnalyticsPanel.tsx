@@ -47,10 +47,11 @@ export default function AnalyticsPanel() {
   }, []);
 
   const rate = totalModules === 0 ? 0 : Math.round((enrolledModules / totalModules) * 100);
-  const reactShared =
-    typeof window !== 'undefined' &&
-    Boolean((window as unknown as Record<string, unknown>).__HOST_REACT__) &&
-    (window as unknown as Record<string, unknown>).__HOST_REACT__ === React;
+  const hostReact =
+    typeof window !== 'undefined'
+      ? ((window as unknown as Record<string, unknown>).__HOST_REACT__ as typeof React | undefined)
+      : undefined;
+  const reactShared = Boolean(hostReact && hostReact.useState === React.useState);
 
   return (
     <div

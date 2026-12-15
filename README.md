@@ -7,7 +7,7 @@
   - `apps/host`（基座 `hostShell`）：动态加载两个远程子应用，提供 `RemoteErrorBoundary` 故障降级隔离、基座事件广播与视图切换
   - `apps/remote-catalog`（子应用 A `remoteCatalog`）：暴露 `./CatalogPanel` 与 `remoteEntry.js`，支持模块增删与启用切换，可独立运行于 `:5001`
   - `apps/remote-analytics`（子应用 B `remoteAnalytics`）：暴露 `./AnalyticsPanel` 与 `remoteEntry.js`，实时订阅跨应用事件总线并绘制同步进度与日志，可独立运行于 `:5002`
-- **依赖共享验证**：三个应用共同声明 `shared: ['react', 'react-dom']`，并在运行时检测 `window.__HOST_REACT__ === React` 显示 `React Singleton: SHARED ✓`，证明 React 单例共享未重复打包。
+- **依赖共享验证**：三个应用共同声明 `shared: ['react', 'react-dom']`，并在运行时检测 `window.__HOST_REACT__.useState === React.useState` 显示 `React Singleton: SHARED ✓`，证明 React 运行时单例共享未重复打包。
 - **在线部署地址**：https://0714cxy.github.io/se3306-exp6/
   - Remote A 独立预览：https://0714cxy.github.io/se3306-exp6/remotes/catalog/
   - Remote B 独立预览：https://0714cxy.github.io/se3306-exp6/remotes/analytics/

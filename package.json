@@ -1,0 +1,29 @@
+{
+  "name": "se3306-exp6",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "build:remotes": "npm --workspace=apps/remote-catalog run build && npm --workspace=apps/remote-analytics run build",
+    "build:host": "npm --workspace=apps/host run build",
+    "build": "node scripts/build-all.mjs",
+    "preview:catalog": "npm --workspace=apps/remote-catalog run preview",
+    "preview:analytics": "npm --workspace=apps/remote-analytics run preview",
+    "preview:host": "npm --workspace=apps/host run preview"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@originjs/vite-plugin-federation": "^1.4.1",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0"
+  }
+}
